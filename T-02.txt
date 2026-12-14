@@ -1,0 +1,5 @@
+Serial: T-02
+User Story: As an Employee, I want to register a new customer profile, so that I can onboard new clients into the bank system.
+
+Acceptance Criteria:
+Customer personal details are verified, saved, and assigned a unique Customer ID.
