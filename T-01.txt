@@ -1,0 +1,5 @@
+Serial: T-01
+User Story: As an Employee, I want to log in with my valid staff credentials, so that I can securely access the internal banking portal.
+
+Acceptance Criteria:
+Employee dashboard and authorized operational tools are displayed after successful authentication.
